@@ -1,0 +1,19 @@
+- **main.py** → 入口文件（启动 GUI）
+- **gui/** → GUI 层（Tkinter 或 PyQt）
+  - main_window.py → 主窗口（日志展示、按钮、模板操作）
+  - file_dialog.py → 文件选择
+  - components/ → 可复用小组件
+- **core/** → 核心逻辑
+  - log_parser.py → 日志解析（正则，多语言）
+  - filter_manager.py → 日志筛选逻辑
+  - template_manager.py → 模板管理
+  - user_tracker.py → 用户习惯收集
+- **storage/** → 数据存储
+  - db.py → SQLite 封装
+  - templates.json → 可选的 JSON 模板存储
+- **services/** → 后端扩展服务
+  - api.py → FastAPI 接口（供 C++/C# 调用）
+  - ml_engine.py → 深度学习模块（未来扩展）
+- **tests/** → 单元测试
+- **requirements.txt** → 依赖
+- **config.py** → 全局配置
